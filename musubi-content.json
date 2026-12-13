@@ -1,5 +1,29 @@
 [
   {
+    "id": "mc-auto-2026-12-13-3",
+    "text": "Carousel: care guide — keep your Musubi tee fresh for years",
+    "cat": "carousel",
+    "note": "Useful = saveable. Subtle quality flex."
+  },
+  {
+    "id": "mc-auto-2026-12-13-2",
+    "text": "\"Auntie's favorite tee\" — let a real auntie style it her way",
+    "cat": "models",
+    "note": "Real person, real fit. No model posing."
+  },
+  {
+    "id": "mc-auto-2026-12-13-1",
+    "text": "Reel: 'POV you pull up to a Westside potluck in Musubi'",
+    "cat": "reel",
+    "note": "Relatable local humor. Highly shareable."
+  },
+  {
+    "id": "mc-auto-2026-12-13-0",
+    "text": "Reel: 'getting ready' get-ready-with-me in a Musubi tee",
+    "cat": "reel",
+    "note": "GRWM format adapted to the brand."
+  },
+  {
     "id": "mc-auto-2026-12-12-3",
     "text": "Product: the banyan / heritage tee with its story line",
     "cat": "product",
@@ -154,30 +178,6 @@
     "text": "Reel: golden-hour shoot timed to tonight's exact golden hour",
     "cat": "reel",
     "note": "Use the JB OS conditions widget to nail the light."
-  },
-  {
-    "id": "mc-auto-2026-12-05-1",
-    "text": "Story: poll two caption options, use the winner on the next post",
-    "cat": "story",
-    "note": "Co-create with the audience."
-  },
-  {
-    "id": "mc-auto-2026-12-05-0",
-    "text": "Story series: a day on the Westside, tagged Musubi",
-    "cat": "story",
-    "note": "Behind-the-life content keeps you top of feed."
-  },
-  {
-    "id": "mc-auto-2026-12-04-3",
-    "text": "Throwback Thursday: island-reggae playlist that fits the brand",
-    "cat": "throwback",
-    "note": "Pair with the JB OS Vibe player."
-  },
-  {
-    "id": "mc-auto-2026-12-04-2",
-    "text": "Reel: unboxing from a real customer (repost UGC)",
-    "cat": "ugc",
-    "note": "Social proof. Ask permission, credit them."
   },
   {
     "id": "mc-auntie-tee",
