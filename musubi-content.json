@@ -1,5 +1,29 @@
 [
   {
+    "id": "mc-auto-2026-12-17-3",
+    "text": "Local spotlight: shout out a Westside small biz wearing Musubi",
+    "cat": "local",
+    "note": "Community-first. Builds real relationships."
+  },
+  {
+    "id": "mc-auto-2026-12-17-2",
+    "text": "Throwback: old-school flyer aesthetic recreated with the new tee",
+    "cat": "throwback",
+    "note": "Nostalgia + product in one frame."
+  },
+  {
+    "id": "mc-auto-2026-12-17-1",
+    "text": "Story poll: which colorway drops next? Let followers pick",
+    "cat": "story",
+    "note": "High engagement, signals you listen to the community."
+  },
+  {
+    "id": "mc-auto-2026-12-17-0",
+    "text": "Models: feature a local athlete / waterman in the gear",
+    "cat": "models",
+    "note": "Aspirational but real to the community."
+  },
+  {
     "id": "mc-auto-2026-12-16-3",
     "text": "Throwback Thursday: first-ever Musubi photo vs now",
     "cat": "throwback",
@@ -154,30 +178,6 @@
     "text": "Models call: feature 3 community members + their why",
     "cat": "models",
     "note": "UGC-style. Real faces over flat-lays."
-  },
-  {
-    "id": "mc-auto-2026-12-11-1",
-    "text": "Reel: spam musubi recipe with the tee on the counter",
-    "cat": "reel",
-    "note": "Food + brand crossover, very local."
-  },
-  {
-    "id": "mc-auto-2026-12-11-0",
-    "text": "Carousel: the meaning behind the design — slide-by-slide",
-    "cat": "carousel",
-    "note": "Cultural context earns product posts their place."
-  },
-  {
-    "id": "mc-auto-2026-12-10-3",
-    "text": "Story Q&A: ask me anything about the brand / next drops",
-    "cat": "story",
-    "note": "Direct connection; surfaces what people want."
-  },
-  {
-    "id": "mc-auto-2026-12-10-2",
-    "text": "Sunrise spam-musubi run — film the Westside drive + first light",
-    "cat": "local",
-    "note": "Lifestyle reel; pair with the conditions/golden-hour times in JB OS."
   },
   {
     "id": "mc-auntie-tee",
