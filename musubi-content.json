@@ -1,5 +1,29 @@
 [
   {
+    "id": "mc-auto-2026-12-20-3",
+    "text": "Reel: 'getting ready' get-ready-with-me in a Musubi tee",
+    "cat": "reel",
+    "note": "GRWM format adapted to the brand."
+  },
+  {
+    "id": "mc-auto-2026-12-20-2",
+    "text": "Reel: 'POV you pull up to a Westside potluck in Musubi'",
+    "cat": "reel",
+    "note": "Relatable local humor. Highly shareable."
+  },
+  {
+    "id": "mc-auto-2026-12-20-1",
+    "text": "Carousel: 5 Westside spots to shoot your Musubi fit",
+    "cat": "local",
+    "note": "Useful + on-brand; invites UGC."
+  },
+  {
+    "id": "mc-auto-2026-12-20-0",
+    "text": "Product: the banyan / heritage tee with its story line",
+    "cat": "product",
+    "note": "Lead with meaning, then the link."
+  },
+  {
     "id": "mc-auto-2026-12-19-3",
     "text": "Story: tide + surf check of the morning (use the JB OS data)",
     "cat": "story",
@@ -154,30 +178,6 @@
     "text": "Story series: a day on the Westside, tagged Musubi",
     "cat": "story",
     "note": "Behind-the-life content keeps you top of feed."
-  },
-  {
-    "id": "mc-auto-2026-12-14-1",
-    "text": "Product drop teaser — close-ups, no full reveal, countdown sticker",
-    "cat": "product",
-    "note": "Build anticipation before the drop."
-  },
-  {
-    "id": "mc-auto-2026-12-14-0",
-    "text": "Story: poll two caption options, use the winner on the next post",
-    "cat": "story",
-    "note": "Co-create with the audience."
-  },
-  {
-    "id": "mc-auto-2026-12-13-3",
-    "text": "Carousel: care guide — keep your Musubi tee fresh for years",
-    "cat": "carousel",
-    "note": "Useful = saveable. Subtle quality flex."
-  },
-  {
-    "id": "mc-auto-2026-12-13-2",
-    "text": "\"Auntie's favorite tee\" — let a real auntie style it her way",
-    "cat": "models",
-    "note": "Real person, real fit. No model posing."
   },
   {
     "id": "mc-auntie-tee",
