@@ -1,5 +1,29 @@
 [
   {
+    "id": "mc-auto-2026-12-31-3",
+    "text": "Story series: a day on the Westside, tagged Musubi",
+    "cat": "story",
+    "note": "Behind-the-life content keeps you top of feed."
+  },
+  {
+    "id": "mc-auto-2026-12-31-2",
+    "text": "Reel: unboxing from a real customer (repost UGC)",
+    "cat": "ugc",
+    "note": "Social proof. Ask permission, credit them."
+  },
+  {
+    "id": "mc-auto-2026-12-31-1",
+    "text": "Throwback Thursday: island-reggae playlist that fits the brand",
+    "cat": "throwback",
+    "note": "Pair with the JB OS Vibe player."
+  },
+  {
+    "id": "mc-auto-2026-12-31-0",
+    "text": "Carousel: care guide — keep your Musubi tee fresh for years",
+    "cat": "carousel",
+    "note": "Useful = saveable. Subtle quality flex."
+  },
+  {
     "id": "mc-auto-2026-12-30-3",
     "text": "Archie ohana mini-shoot — kid-sized gear at the beach park",
     "cat": "ohana",
@@ -154,30 +178,6 @@
     "text": "Throwback Thursday: the Kalohe Kai song that defined the summer",
     "cat": "throwback",
     "note": "Tie the era to a current drop. Island-reggae nostalgia."
-  },
-  {
-    "id": "mc-auto-2026-12-24-1",
-    "text": "Carousel: 'made for the cousins' — the ohana line concept",
-    "cat": "ohana",
-    "note": "Family/community as the brand's core."
-  },
-  {
-    "id": "mc-auto-2026-12-24-0",
-    "text": "BTS: the rejected designs — what didn't make the cut and why",
-    "cat": "bts",
-    "note": "Transparency builds taste and trust."
-  },
-  {
-    "id": "mc-auto-2026-12-23-3",
-    "text": "Models: pau-hana crew shot, everyone in a different piece",
-    "cat": "models",
-    "note": "Group energy; shows range without flat-lays."
-  },
-  {
-    "id": "mc-auto-2026-12-23-2",
-    "text": "Reel: golden-hour shoot timed to tonight's exact golden hour",
-    "cat": "reel",
-    "note": "Use the JB OS conditions widget to nail the light."
   },
   {
     "id": "mc-auntie-tee",
